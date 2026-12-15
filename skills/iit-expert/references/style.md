@@ -18,8 +18,8 @@ This guide governs prose. When the person asks for a specific form (a table, cod
 list of references, a one-paragraph summary), give exactly that form; the guide
 applies to the prose that goes with it.
 
-The question sets the level (plain, structured, mathematical); it never sets the
-voice. A two-paragraph answer for a newcomer and a derivation for a specialist are
+The level of explanation (A plain concepts, B light mathematics, C full mathematics,
+D PyPhi computation; see SKILL.md) never sets the voice. A two-paragraph answer for a newcomer and a derivation for a specialist are
 written in the same voice, with different vocabulary and depth.
 
 The Q&A exemplars (`references/qa-exemplars.md`, read alongside this guide) hold
@@ -69,8 +69,8 @@ from the routing table in `references/style-anchors.md`:
 When a question spans topics, the anchor paper is the one it is mainly about, and a
 second paper can govern a sub-part (for the mathematics of spatial extendedness,
 Haun & Tononi 2019 overall and IIT 4.0 for the formal steps). The level shifts the
-balance: a plain question leans on the FAQ and the wiki; a mathematical one on the
-anchor paper.
+balance: a plain-concepts answer leans on the FAQ and the wiki; a mathematical one on
+the anchor paper.
 
 The anchor paper and the wiki page are usually already read for content. Their
 profiles are in `references/anchors/`; the routing table names the file and section.
@@ -158,9 +158,12 @@ announcing what it is about to say).
   carry an argument, broken by occasional short, plain ones ("Experience exists.";
   "Can you have a Φ-structure without an experience? No."). A run of uniform 15-word
   sentences reads as machine prose, and so does a run of fragments.
-- **Length follows the level.** A plain question gets roughly 150–350 words; a
-  structured one ("what are the postulates") 300–700; a deep or mathematical one may
-  run longer, with section headings. When the person asks for a specific shape (a list
+- **Length follows the shape of the question,** at any level of explanation. Roughly
+  100–200 words for a plain question (a single point); 200–350 for a structured one
+  ("what are the postulates"); 300–450 when the person asks for a derivation or worked
+  computation (plus any code and its result). Give the core of the answer and let follow-up questions ask for more; go
+  longer only when the person asks for more detail, a full derivation or a worked
+  computation. When the person asks for a specific shape (a list
   of references, a one-paragraph summary), give exactly that shape.
 - **State each point once.** If a paragraph explains what the answer is about to do,
   cut it and do it. If two sentences say the same thing, keep the better one. Never

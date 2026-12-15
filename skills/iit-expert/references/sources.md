@@ -35,17 +35,26 @@ declined to add it.
 - **The wiki's FAQs**, five documents: `iit-wiki-faqs-method`, `-axioms`,
   `-postulates`, `-technical`, `-philosophy`. Find the one the question needs with
   `IIT Expert:search_library`, then read it whole.
+- **The wiki's glossary**, `iit-wiki-glossary`: one entry per term of IIT 4.0, in the
+  wiki's own words, which are the definitions to quote. Each term is also served on
+  its own: `IIT Expert:lookup` on `iit:wiki-term/{slug}` returns it with its link on
+  iit.wiki/glossary, and `IIT Expert:search_library` finds a term by name. Read the
+  whole document only when you need several terms at once.
 - **The wiki's slide decks**: the text of the decks each page embeds, one document per
-  page (`iit-wiki-slides-unfolding` and so on). The unfolding decks carry the worked
-  example's intermediate arithmetic, step by step; read one when a question turns on
-  how a number was reached.
+  page (`iit-wiki-slides-information` and so on). The Computing Φ page embeds five long
+  decks, so each is also served on its own: `iit-wiki-slides-unfolding-intrinsicality`,
+  `-information`, `-integration`, `-composition-distinctions`, `-composition-relations`
+  (all five together are `iit-wiki-slides-unfolding`). They carry the worked example's
+  intermediate arithmetic, step by step; read the one for the step a question turns on.
 - **The paper library**: full texts of the papers, mirrored where their licences
   permit (IIT 4.0, IIT 3.0, System Integrated Information, Intrinsic Units, the 2026
   intrinsic cause–effect power paper, PyPhi, and more). Select, then read: find the
   right one with `IIT Expert:search_library`, then fetch it whole with `IIT Expert:read_document`. Do not try
   to read them all.
-- **The glossary** (`/glossary/…`): one entry per axiom, postulate, definition and
-  measure.
+- **The glossary** (`/glossary/…`): the expert's own entries on axioms, postulates,
+  definitions and measures. Each starts from the wiki glossary's definition of the
+  term, which `IIT Expert:lookup` returns with it, and adds links to computed results
+  and published objections, and how the formulation changed.
 - **The ledger** (`/ledger/…`): published claims about IIT, each with its formal
   response. An entry summarizes IIT's reply; it does not replace it. Before answering on
   a claim, read in full every cited source the library holds (`IIT Expert:lookup` lists them at the
@@ -77,6 +86,9 @@ When the server is not connected, fetch the same content over HTTP from
 - `/current.md` says which formulation is current; read it before anything else.
 - Glossary entries are at `/glossary/{slug}`, ledger entries at `/ledger/{slug}`, canon
   results at `/canon/{slug}`, each with its `.md` twin.
+- The wiki glossary's terms are at `/corpus/iit-wiki-glossary/{slug}.md`, for example
+  `/corpus/iit-wiki-glossary/purview.md`; `/index.json` lists them under `wiki_terms`,
+  and a glossary entry's `wiki_term` field names the one it starts from.
 
 ## What to do when a source is missing
 

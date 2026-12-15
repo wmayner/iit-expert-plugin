@@ -220,7 +220,7 @@ Scope: the non-FAQ pages of the IIT wiki. This profiles **voice, not content**. 
 
 ## 12. Glossary of IIT Terms
 
-- **Page and where to find it**: In the IIT Expert library as the document `iit-wiki-glossary`. It matches the IIT 4.0 terminology ("This glossary corresponds to the terminology in IIT 4.0").
+- **Page and where to find it**: In the IIT Expert library as the document `iit-wiki-glossary`, and each term on its own as `iit:wiki-term/{slug}` through `IIT Expert:lookup`. It matches the IIT 4.0 terminology ("This glossary corresponds to the terminology in IIT 4.0").
 - **Topics it anchors**: "What does X mean?" for any term (complex, distinction, relation, Φ-fold, intrinsic information, the principles of being and of maximal and minimal existence, grain, unit, NSC vs. NCC, PCI, meaning, entity, legacy terms).
 - **Voice profile**:
   - Each entry is **definitional** and opens "A/The *X* is …" or "In IIT, *X* refers to …", with the head term italicized. Most are 1–3 paragraphs, and the first sentence stands alone as the definition.
