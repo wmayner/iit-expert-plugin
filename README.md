@@ -35,25 +35,36 @@ codex plugin add iit-expert@iit-expert
 
 Open Customize → From GitHub Repository and enter `wmayner/iit-expert-plugin`.
 
-**claude.ai and Claude Desktop** cannot install plugins from this repository; follow <https://learniit.org/install>.
+**claude.ai and Claude Desktop**
+
+Click Plugins in the sidebar (or Customize → Plugins), choose Add → Add
+marketplace and enter `wmayner/iit-expert-plugin`. Then add the `iit-expert`
+plugin, and on its page, under Connectors, add or connect the `iit-expert`
+connector. If Add marketplace is missing, as it can be on Team and Enterprise
+plans, <https://learniit.org/install> gives the steps for adding the connector
+and the skill separately.
 
 To compute IIT quantities, pair it with PyPhi's MCP server, described at
 <https://pyphi.readthedocs.io/en/latest/howto/ai-assistants.html>.
 
 ## Updating
 
-The connector is always current. The skill is a copy on your machine, and it
-stays at the version you installed until you update it.
+The connector is always current. The skill is a copy, on your machine or in
+your account, and it changes only when that copy is updated.
 
 **Claude Code**
 
 ```
+claude plugin marketplace update iit-expert
 claude plugin update iit-expert@iit-expert
 ```
 
-Restart Claude Code afterwards. To receive later versions without running the
-command, run `/plugin`, open the Marketplaces tab, select `iit-expert` and
-choose Enable auto-update.
+The first command fetches the latest version from GitHub. Without it, the
+second can report that you already have the latest version when you don't.
+Then restart Claude Code, or run `/reload-plugins` in a session that is
+already running. To receive later versions without running the commands, run
+`/plugin`, open the Marketplaces tab, select `iit-expert` and turn on
+auto-update.
 
 **Codex**
 
@@ -65,7 +76,8 @@ codex plugin marketplace upgrade iit-expert
 
 Open Customize and click Refresh on the IIT Expert plugin.
 
-**claude.ai and Claude Desktop**: download the skill again from
+**claude.ai and Claude Desktop**: a plugin added from the marketplace updates
+on its own. If you uploaded the skill instead, download it again from
 <https://learniit.org/install> and upload it in place of the earlier copy.
 
 ## Keeping the skill current
