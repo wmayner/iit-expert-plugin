@@ -31,7 +31,7 @@ read; answer from their profile alone and say nothing about it.
 
 | Topic of the question | Anchor paper (slug) | Second anchor, for sub-parts | Wiki page | FAQ doc | Profile file |
 |---|---|---|---|---|---|
-| What IIT is; the method; consciousness-first; "good explanation" | Tononi & Boly 2025 (`tononi-boly-2025`) | Ellia et al. 2021 (`ellia-2021`) for why not start from the brain | Overview (iit-wiki §1) | `iit-wiki-faqs-method` | wiki.md §1 |
+| What IIT is; the method; consciousness-first; "good explanation" | Tononi & Boly 2025 (`tononi-2025b`) | Ellia et al. 2021 (`ellia-2021`) for why not start from the brain | Overview (iit-wiki §1) | `iit-wiki-faqs-method` | wiki.md §1 |
 | The 0th axiom; realism, operational physicalism, atomism; cause–effect power | Tononi & Boly 2025 | Tononi et al. 2022 (`tononi-2023`) for existence as cause–effect power | Foundations (iit-wiki §2) | `iit-wiki-faqs-axioms`, `-philosophy` | wiki.md §2 |
 | The axioms, one or all; essential vs accidental properties | Tononi & Boly 2025 | — | Axioms & Postulates hub + the axiom's own page (iit-wiki §3–8) | `iit-wiki-faqs-axioms` | wiki.md §3–4 |
 | The postulates; how a complex is identified; φs, the minimum partition, intrinsic information | IIT 4.0 (`albantakis-2023b`) | Marshall et al. 2023 (`marshall-2023`) for φs and partitions; Mayner et al. 2026 (`mayner-2026`) for intrinsic differentiation/specification | The postulate's page (iit-wiki §4–8) + Computing Φ (iit-wiki §11) | `iit-wiki-faqs-postulates`, `-technical` | formal.md §1–2, §4; wiki.md §4, §6 |

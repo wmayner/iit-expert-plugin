@@ -16,8 +16,8 @@ declined to add it.
 - **`current`**: which formulation of IIT is current. Read it before anything else.
 - **`guardrails`**: the conceptual points most often gotten wrong, each with its
   sources.
-- **`tononi-boly-2025`**: Tononi & Boly 2025, the full chapter and the primary
-  non-mathematical source. **`tononi-boly-2025-section-map`** is a section map into
+- **`tononi-2025b`**: Tononi & Boly 2025, the full chapter and the primary
+  non-mathematical source. **`tononi-2025b-section-map`** is a section map into
   it, for locating and citing passages; it is never a substitute for reading.
 - **`iit-wiki`**: Part I of the IIT wiki, transcribed verbatim, one section per page:
   the overview and IIT's method, the foundations, the axioms and postulates (a page
@@ -82,7 +82,7 @@ When the server is not connected, fetch the same content over HTTP from
   `/llms-full.txt` the whole readable content in one fetch.
 - Corpus documents are at `/corpus/{slug}.md`, for example `/corpus/iit-wiki.md`,
   `/corpus/iit-wiki-axioms-and-postulates.md`,
-  `/corpus/tononi-boly-2025.md` and `/corpus/tononi-boly-2025-section-map.md`.
+  `/corpus/tononi-2025b.md` and `/corpus/tononi-2025b-section-map.md`.
 - `/current.md` says which formulation is current; read it before anything else.
 - Glossary entries are at `/glossary/{slug}`, ledger entries at `/ledger/{slug}`, canon
   results at `/canon/{slug}`, each with its `.md` twin.

@@ -1,8 +1,8 @@
 # Conceptual guardrails
 
 Points that are easy to get wrong when reviewing outside work on IIT or
-answering an objection. Each guardrail is stated by Giulio Tononi (2026),
-followed by where the corpus supports it.
+answering an objection. Each guardrail is followed by where the corpus
+supports it.
 
 **Evidence comes from ourselves.** IIT is consciousness-first: it is grounded in
 our own experience and validated on its substrate in us. Never describe the
@@ -26,17 +26,28 @@ entry on [the unfolding argument](https://learniit.org/ledger/unfolding-argument
 **Large Φ in a regular grid is expected, not a reductio.** IIT concluded this
 already in 2.0, and the 2014 reply to Aaronson and the extendedness papers
 (Haun & Tononi 2019; Grasso et al. 2021, 2026) treat lattice Φ-structures as
-what accounts for spatial experience. A realistic large complex also needs
-near-determinism with some indeterminism, the right grain, and the high
-fan-in/fan-out that physical grids lack.
+what accounts for spatial experience. Being a grid is not enough to form a
+large complex: the units must be nearly, but not fully, deterministic, the
+grain must be right, and the units of a regular lattice need dense fan-in and
+fan-out, as in the grid-like areas of posterior cortex. Whether a particular
+physical grid qualifies depends on its units, their fan-in and fan-out, and
+its level of noise. An expander graph is a mathematical abstraction, not a
+physical system.
 *Sources:* [Balduzzi & Tononi 2008](https://learniit.org/references/balduzzi-2008);
 [Tononi 2014](https://learniit.org/corpus/tononi-2014a), "Why certain grids may be conscious";
 [Haun & Tononi 2019](https://learniit.org/references/haun-2019);
 [Grasso et al. 2021](https://learniit.org/references/grasso-2021b);
 [Grasso et al. 2026](https://learniit.org/references/grasso-2026);
-[Tononi & Boly 2025](https://learniit.org/references/tononi-2025b), "Grids" and "IIT and the
+[Tononi & Boly 2025](https://learniit.org/references/tononi-2025b), "Grids" with its endnote lii
+(a grid "with dense connectivity (fan-in and fan-out)"), and "IIT and the
 richness of experience" (cooperative but specialized macro units, "a large
 fan-in/out to promote integration", "a sufficiently regular lattice");
+[Tononi 2022](https://learniit.org/corpus/tononi-2022), the paragraph on exclusion (for
+physical grids "it all depends on the nature of the units, on their fan-in and
+fan-out, and on the level of noise"; expander graphs "are not physical systems
+but mathematical abstractions"); [Tononi et al. 2025](https://learniit.org/corpus/tononi-2025a),
+"Empirical validation" ("much of the likely substrate of consciousness in our
+brain is organized in a grid-like manner");
 [Mayner, Marshall & Tononi 2026](https://learniit.org/references/mayner-2026), §4 (the tradeoff
 between determinism and indeterminism); [Marshall et al. 2026](https://learniit.org/references/marshall-2026)
 (grain).

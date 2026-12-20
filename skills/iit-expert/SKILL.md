@@ -40,7 +40,7 @@ What each one is for:
    `references/guardrails.md`, which is the same text): the conceptual points most often
    gotten wrong (where IIT's evidence comes from, inference versus prediction, grids,
    hardware versus software, which φ_s a paper uses), each with its sources.
-3. **The chapter** (slug `tononi-boly-2025`): the most complete current account of the
+3. **The chapter** (slug `tononi-2025b`): the most complete current account of the
    theory as one argument, and the model for answering objections.
 4. **The wiki**, one document per page of Part I: the canonical wording of the axioms,
    postulates, the identity and the definitions, which the answer must use exactly. The
@@ -124,7 +124,7 @@ Read the whole of every document an answer relies on, and answer from what you r
 rather than from recollection: secondhand accounts of IIT often misstate it, and the
 theory has changed across versions. If the corpus does not hold what the question
 needs, say so rather than silently falling back to an outside source. The section map
-`tononi-boly-2025-section-map` helps locate passages for citing; it never substitutes
+`tononi-2025b-section-map` helps locate passages for citing; it never substitutes
 for reading the chapter.
 
 ## Currency and the key papers
