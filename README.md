@@ -38,9 +38,8 @@ Open Customize → From GitHub Repository and enter `wmayner/iit-expert-plugin`.
 **claude.ai and Claude Desktop**
 
 Click Plugins in the sidebar (or Customize → Plugins), choose Add → Add
-marketplace and enter `wmayner/iit-expert-plugin`. Then add the `iit-expert`
-plugin, and on its page, under Connectors, add or connect the `iit-expert`
-connector. If Add marketplace is missing, as it can be on Team and Enterprise
+marketplace and enter `wmayner/iit-expert-plugin`. Then add IIT Expert, and
+on its page, under Connectors, add or connect its connector. If Add marketplace is missing, as it can be on Team and Enterprise
 plans, <https://learniit.org/install> gives the steps for adding the connector
 and the skill separately.
 

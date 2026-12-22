@@ -7,6 +7,7 @@
   "plugins": [
     {
       "name": "iit-expert",
+      "displayName": "IIT Expert",
       "source": "./",
       "description": "Work in progress. The IIT Expert skill and the learniit.org connector."
     }
