@@ -171,11 +171,11 @@ theory.
   substrate specifies; the substrate's organization explains why that structure obtains.
   Keep the two clauses apart.
 - **The axioms**: the 0th axiom, existence, then the five in fixed order, intrinsicality,
-  information, integration, exclusion, composition; experience is intrinsic, specific,
-  unitary, definite, structured. When listing them, name all five in the wiki hub's
-  wording (`references/anchors/wiki.md`, section 3). A complex is identified by the
-  first four postulates; composition then unfolds its Φ-structure of distinctions and
-  relations.
+  information, integration, exclusion, composition; every experience is intrinsic,
+  specific, unitary, definite, structured. When listing them, name all five in the wiki
+  hub's wording (`references/guardrails.md` and `references/anchors/wiki.md`, section 3).
+  A complex is identified by the first four postulates; composition then unfolds its
+  Φ-structure of distinctions and relations.
 - **Superseded terms stay historical**: *concept* is now **distinction**, *conceptual
   structure* is now **Φ-structure**. IIT asserts an *identity*, never an "objective
   correlate".
