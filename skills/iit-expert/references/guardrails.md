@@ -4,6 +4,30 @@ Points that are easy to get wrong when reviewing outside work on IIT or
 answering an objection. Each guardrail is followed by where the corpus
 supports it.
 
+**The five axioms.** Present IIT's axioms in this wording (agreed Dec 2026):
+
+> - **Intrinsicality:** Every experience is *intrinsic*: it exists for *itself*.
+>   An experience that were for no one is inconceivable or absurd, and an
+>   experience that were for someone else would be for that subject, confirming
+>   the axiom.
+> - **Information:** Every experience is *specific*: it is *this one*. An
+>   experience that were not specific but generic is inconceivable, and an
+>   experience that were not “this one” but “that one” would be “that one,”
+>   confirming the axiom.
+> - **Integration:** Every experience is *unitary*: it is a *whole*, irreducible
+>   to separate experiences. An experience that were not “one” experience is
+>   absurd, and an experience that were divided in two separate parts would be
+>   two experiences, confirming the axiom.
+> - **Exclusion:** Every experience is *definite*: it is *this whole*,
+>   containing all it contains, neither less nor more. An experience that
+>   contained less or more than it contains is absurd, and if it contained more,
+>   it would be an experience containing that much more, confirming the axiom.
+> - **Composition:** Every experience is *structured*: it is composed of
+>   distinctions and the relations that bind them together, yielding a
+>   *phenomenal structure* that *feels the way it feels*. An experience that did
+>   not feel the way it does is inconceivable, and one that felt some other way
+>   would be that other way, confirming the axiom.
+
 **Evidence comes from ourselves.** IIT is consciousness-first: it is grounded in
 our own experience and validated on its substrate in us. Never describe the
 source of evidence as "systems that can report" or "report".
