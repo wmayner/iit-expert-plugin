@@ -216,18 +216,23 @@ the best answer is a demonstration with a model system: an IIT computation in Py
 At levels A to C, show no code and install nothing. Where Python is already available,
 you may quietly check arithmetic you do by hand; the answer itself stays free of code.
 
-PyPhi has its own MCP server, separate from the IIT Expert server: a software driver
-(`build_substrate`, `analyze`, `configure_parallel`, `prepare_campaign`, `plot`) that
-runs in the person's Python environment. If it is connected, use it for computations.
-The two servers share nothing: the IIT Expert server serves the theory's content and
-never computes; the PyPhi server drives the software.
+Use any local install of PyPhi 2.0. In a sandbox without PyPhi, install it
+(`pip install "pyphi>=2.0.0rc3"`; the API of version 1.2 differs) rather than skipping
+the computation.
 
-Otherwise use any local install of PyPhi 2.0. In a sandbox without PyPhi, install it
-(`pip install "pyphi>=2.0.0rc3"`; a bare `pip install pyphi` gets 1.2, whose API differs) rather than skipping the computation:
+PyPhi has its own skill, `pyphi`, which says how to use the software: how to build a
+model system, which mistakes to avoid, and how to read a result. If you have that skill,
+load it before you write code. Otherwise read it in the installed package, at
+`.agents/skills/pyphi/SKILL.md` in the folder of `pyphi.__file__`. The release candidates
+up to 2.0.0rc4 don't contain it. In a project, `uvx library-skills --claude` installs it
+from the package. The theory itself still comes from the sources above, not from PyPhi's
+skill.
+
+The basic calls:
 
 ```python
 import pyphi
-sub = pyphi.Substrate(tpm, cm=cm, node_labels=labels)
+sub = pyphi.Substrate(tpm, cm, labels)
 analysis = pyphi.analyze(sub, state)
 analysis.phi             # φ_s, system integrated information (the MIP is analysis.sia)
 analysis.big_phi         # Φ, structure integrated information

@@ -43,7 +43,7 @@ on its page, under Connectors, add or connect its connector. If Add marketplace 
 plans, <https://learniit.org/install> gives the steps for adding the connector
 and the skill separately.
 
-To compute IIT quantities, pair it with PyPhi's MCP server, described at
+To compute IIT quantities, pair it with PyPhi's own skill, described at
 <https://pyphi.readthedocs.io/en/latest/howto/ai-assistants.html>.
 
 ## Updating

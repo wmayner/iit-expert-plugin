@@ -1,7 +1,7 @@
 {
   "name": "iit-expert",
   "displayName": "IIT Expert",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Work in progress. Answers questions about Integrated Information Theory from its primary literature, through the IIT Expert skill and the learniit.org connector.",
   "author": {
     "name": "Center for Sleep and Consciousness, University of Wisconsin–Madison"
