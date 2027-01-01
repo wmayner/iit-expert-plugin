@@ -35,7 +35,13 @@ codex plugin add iit-expert@iit-expert
 
 Open Customize → From GitHub Repository and enter `wmayner/iit-expert-plugin`.
 
-**claude.ai and Claude Desktop** cannot install plugins from this repository; follow <https://learniit.org/install>.
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/wmayner/iit-expert-plugin
+```
+
+For **claude.ai**, **Claude Desktop** and **Gemini** (gemini.google.com), follow <https://learniit.org/install>.
 
 To compute IIT quantities, pair it with PyPhi's MCP server, described at
 <https://pyphi.readthedocs.io/en/latest/howto/ai-assistants.html>.
@@ -65,13 +71,22 @@ codex plugin marketplace upgrade iit-expert
 
 Open Customize and click Refresh on the IIT Expert plugin.
 
-**claude.ai and Claude Desktop**: download the skill again from
-<https://learniit.org/install> and upload it in place of the earlier copy.
+**Gemini CLI**
+
+```
+gemini extensions update iit-expert
+```
+
+Restart Gemini CLI afterwards. To receive later versions automatically, pass
+`--auto-update` when installing.
+
+**claude.ai, Claude Desktop and Gemini**: follow the updating steps at
+<https://learniit.org/install>.
 
 ## Keeping the skill current
 
 The skill's source is maintained in the IIT Expert repository and copied here
-with its `build/sync_plugin.py`, which also sets the version in both manifests.
+with its `build/sync_plugin.py`, which also sets the version in every manifest.
 Claude Code offers an update only when the version changes.
 `scripts/check_manifests.py` runs on every push and fails if the manifests
 disagree.

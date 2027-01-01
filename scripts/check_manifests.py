@@ -3,7 +3,9 @@
 Claude Code reads ``.claude-plugin/`` and ``.mcp.json``; Codex reads
 ``.claude-plugin/`` and the Agent Plugins ``mcp.json``, whose ``type`` it
 requires; Cursor reads ``.cursor-plugin/``, whose ``plugin.json`` declares the
-connector inline because Cursor expects no ``type``. The fields every agent
+connector inline because Cursor expects no ``type``; Gemini CLI reads
+``gemini-extension.json``, which declares the connector inline with
+``httpUrl`` and discovers ``skills/`` automatically. The fields every agent
 shows a user must match, and every MCP entry must name the same connector.
 """
 
@@ -13,13 +15,22 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SHARED = ("name", "version", "description", "homepage", "repository", "license", "author")
+GEMINI_SHARED = ("name", "version", "description")
 MANIFESTS = ("plugin.json", ".claude-plugin/plugin.json", ".cursor-plugin/plugin.json")
+GEMINI_MANIFEST = "gemini-extension.json"
 MCP_FILES = (".mcp.json", "mcp.json")
 MARKETPLACES = (".claude-plugin/marketplace.json", ".cursor-plugin/marketplace.json")
 
 
 def load(relative: str) -> dict:
     return json.loads((ROOT / relative).read_text(encoding="utf-8"))
+
+
+def _server_urls(path: str) -> set[str]:
+    return {
+        server.get("httpUrl") or server["url"]
+        for server in load(path)["mcpServers"].values()
+    }
 
 
 def problems() -> list[str]:
@@ -29,9 +40,18 @@ def problems() -> list[str]:
         for field in SHARED:
             if manifest.get(field) != reference.get(field):
                 found.append(f"{path}: {field} differs from {MANIFESTS[0]}")
+    gemini = load(GEMINI_MANIFEST)
+    for field in GEMINI_SHARED:
+        if gemini.get(field) != reference.get(field):
+            found.append(f"{GEMINI_MANIFEST}: {field} differs from {MANIFESTS[0]}")
+    for name, server in (gemini.get("mcpServers") or {}).items():
+        if "httpUrl" not in server:
+            found.append(
+                f"{GEMINI_MANIFEST}: mcpServers.{name} must use httpUrl for Streamable HTTP"
+            )
     urls = {
-        path: {server["url"] for server in load(path)["mcpServers"].values()}
-        for path in (*MCP_FILES, ".cursor-plugin/plugin.json")
+        path: _server_urls(path)
+        for path in (*MCP_FILES, ".cursor-plugin/plugin.json", GEMINI_MANIFEST)
     }
     if len({frozenset(value) for value in urls.values()}) != 1:
         found.append(f"MCP files name different servers: {urls}")
